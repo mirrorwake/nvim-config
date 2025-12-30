@@ -1,5 +1,3 @@
-if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
-
 -- Customize Mason
 
 ---@type LazySpec
@@ -13,9 +11,18 @@ return {
       ensure_installed = {
         -- install language servers
         "lua-language-server",
+        "pyright",
+        "nil",
+        "ansible-language-server",
 
         -- install formatters
         "stylua",
+        "alejandra",
+        "black",
+
+        -- install linters?
+        "pylint",
+        "ansible-lint",
 
         -- install debuggers
         "debugpy",
